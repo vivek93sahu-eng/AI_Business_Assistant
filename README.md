@@ -83,6 +83,16 @@ For an existing virtual environment, the app can also read the key from `.venv/.
 
 Keep API keys private and do not commit `.env` files to source control.
 
+### Streamlit Community Cloud
+
+In the Streamlit Cloud app, open **Manage app → Settings → Secrets** and add:
+
+```toml
+GEMINI_API_KEY = "your_gemini_api_key_here"
+```
+
+Then reboot or redeploy the app.
+
 ## Run the Application
 
 ```powershell
